@@ -1,0 +1,100 @@
+{
+  "environment": {
+    "python_version": "3.11.2",
+    "platform": "Linux-6.12.105+-x86_64-with-glibc2.36",
+    "cpu_count": 2,
+    "seed": 42,
+    "num_clients": 50,
+    "num_days": 504,
+    "risk_free_rate_annual": 0.06,
+    "fee_bps": 5,
+    "base_slippage_bps": 3,
+    "with_adversarial_scenarios": true
+  },
+  "performance": {
+    "wall_time_sec": 83.451,
+    "throughput_account_days_per_sec": 302.0,
+    "decision_latency_ms": {
+      "p50": 3.164,
+      "p95": 4.8597,
+      "p99": 5.6462
+    },
+    "gate_latency_ms": {
+      "p50": 0.1588,
+      "p95": 0.2589,
+      "p99": 0.3076
+    },
+    "gate_overhead_pct_of_decision": 1.93
+  },
+  "compliance_and_audit": {
+    "auditor_passed": true,
+    "active_breaches": 0,
+    "unremedied_passive_breaches": 0,
+    "rogue_orders_approved": 0,
+    "ledger_hash": "dcd5c03edaa5d4d5b635c7a480b385df3632efcc4573e77c58abffd3db26aa55",
+    "total_journal_entries": 81121,
+    "audit_decision_counts": {
+      "PROPOSED": 9611,
+      "APPROVED": 4596,
+      "REJECTED": 8158
+    },
+    "block_counts_by_rule": {
+      "R11": 8,
+      "R3": 268,
+      "R4": 7656,
+      "R5": 4,
+      "R8": 222
+    },
+    "block_rate_pct_by_rule": {
+      "R11": 0.08,
+      "R3": 2.79,
+      "R4": 79.66,
+      "R5": 0.04,
+      "R8": 2.31
+    },
+    "passive_breach_remediation": {
+      "count": 0,
+      "mean_days": 0.0,
+      "max_days": 0,
+      "grace_period_days": 5
+    }
+  },
+  "profile_metrics": [
+    {
+      "profile": "CONSERVATIVE",
+      "num_clients": 18,
+      "managed_sharpe": -1.3445,
+      "baseline_sharpe": -1.1774,
+      "managed_max_drawdown_pct": 6.92,
+      "baseline_max_drawdown_pct": 11.32,
+      "managed_annual_turnover_pct": 330.69,
+      "managed_total_costs_paise": 104657550,
+      "baseline_total_costs_paise": 13594599,
+      "tracking_error_pct": 3.95
+    },
+    {
+      "profile": "MODERATE",
+      "num_clients": 17,
+      "managed_sharpe": -1.0186,
+      "baseline_sharpe": -1.2032,
+      "managed_max_drawdown_pct": 18.82,
+      "baseline_max_drawdown_pct": 18.38,
+      "managed_annual_turnover_pct": 409.28,
+      "managed_total_costs_paise": 176147548,
+      "baseline_total_costs_paise": 20109590,
+      "tracking_error_pct": 2.76
+    },
+    {
+      "profile": "AGGRESSIVE",
+      "num_clients": 15,
+      "managed_sharpe": -0.9033,
+      "baseline_sharpe": -0.9616,
+      "managed_max_drawdown_pct": 22.68,
+      "baseline_max_drawdown_pct": 28.18,
+      "managed_annual_turnover_pct": 340.15,
+      "managed_total_costs_paise": 208224651,
+      "baseline_total_costs_paise": 33488641,
+      "tracking_error_pct": 2.57
+    }
+  ]
+}
