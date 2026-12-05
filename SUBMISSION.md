@@ -2,7 +2,7 @@
 **Candidate Name:** Vandit Pandey  
 **Institution & Roll Identifier:** VIT BHOPAL 23BCE11005 
 **GitHub Repository Link:** https://github.com/vandit0007/Submit 
-**Target Commit Hash:** git@github.com:vandit0007/Submit.git
+**Target Commit Hash:** 8b600c5297ad4c6a273cda8591926d0bbd38010d
 
 ## 1. Problem Definition
 Autonomous wealth management requires continuous multi-account rebalancing across volatile regimes without ever executing unsuitable, concentrated, illiquid, or unauthorized trades. The core engineering challenge is guaranteeing hard compliance invariants across 50 heterogeneous client accounts over 504 trading days—even under market crashes, credit defaults, KYC expirations, rogue agent proposals, and prompt-injection attacks.
